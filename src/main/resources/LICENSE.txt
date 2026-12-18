@@ -1,0 +1,10 @@
+BoxKit / 方块随身盒
+Copyright © 2026 zwy2006. All rights reserved.
+
+允许免费安装本模组，并在客户端和服务器上免费运行和游玩。
+除上述许可及法律允许的情形外，未经权利人许可，不得复制、修改、再分发或销售本模组。
+本声明仅涵盖作者享有权利的 BoxKit 代码和资源，第三方依赖和游戏资源沿用各自许可。
+
+Permission is granted to install, run and play this mod free of charge on clients and servers.
+Except as permitted above or by law, copying, modification, redistribution and sale require permission from the rights holder.
+These terms apply only to the author's BoxKit code and assets. Third-party dependencies and game assets retain their own licenses.
