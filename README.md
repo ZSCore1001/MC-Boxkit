@@ -22,6 +22,12 @@ gradle build
 
 仓库附带的 JAR 使用 Java 21 和 Tiny Remapper 构建。已运行权限、等级换算和物品附魔测试，尚未完成游戏界面及多人联机实测。
 
-## 授权
+## 开源许可
 
-作者为 zwy2006。源码公开可读，作者保留所有权利，允许免费安装、运行和游玩。详见 [LICENSE](LICENSE)。封面由 AI 生成。
+Copyright © 2026 zwy2006.
+
+MC盒子（BoxKit）采用 GNU 通用公共许可证第 3 版（GPL-3.0-only，仅限第 3 版）。分发修改版时，请按该许可证提供对应源码并保留版权及许可声明。Fabric API、Minecraft 和其他第三方资源仍适用各自的许可。
+
+[许可证全文](LICENSE) · [模组源码](src)
+
+封面由 AI 生成。

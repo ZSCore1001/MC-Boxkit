@@ -21,6 +21,9 @@
   "authors": [
     "zwy2006"
   ],
-  "license": "LicenseRef-All-Rights-Reserved",
-  "description": "方块随身盒 / BoxKit · Waypoints, items, enchantments and effects."
+  "license": "GPL-3.0-only",
+  "description": "方块随身盒 / BoxKit · Waypoints, items, enchantments and effects.",
+  "contact": {
+    "sources": "https://github.com/ZSCore1001/MC-Boxkit"
+  }
 }
