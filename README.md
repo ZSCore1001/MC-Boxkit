@@ -20,7 +20,7 @@
 gradle build
 ```
 
-仓库附带的 JAR 使用 Java 21 和 Tiny Remapper 构建。已运行权限、等级换算和物品附魔测试，尚未完成游戏界面及多人联机实测。
+仓库附带的 JAR 使用 Java 21 和 Tiny Remapper 构建。已运行权限、等级换算和物品附魔测试
 
 ## 开源许可
 
